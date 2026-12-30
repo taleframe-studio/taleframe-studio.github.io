@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taleframe: short history films from a written story</title>
+<meta name="description" content="Taleframe turns a written story into a narrated 3D cartoon film for phones. Watch seven finished films.">
+<meta property="og:title" content="Taleframe">
+<meta property="og:description" content="A written story in, a narrated 3D cartoon history film out.">
+<meta property="og:image" content="https://taleframe-studio.github.io/posters/mandela.jpg">
+<meta property="og:url" content="https://taleframe-studio.github.io/">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><strong>Taleframe</strong><a href="https://www.youtube.com/@TinyHistoryTown">Tiny History Town on YouTube</a></header>
+<main>
+<div class="hero">
+<div>
+<h1>Write the story. <em>Watch it happen.</em></h1>
+<p>Taleframe is a studio that turns a written script into a narrated 3D cartoon film, sized for a phone screen.</p>
+<a class="button" href="#films">Watch the films</a>
+</div>
+<figure><video controls playsinline preload="none" poster="posters/mandela.jpg" src="videos/mandela.mp4" aria-label="Mandela&#x27;s Number Six"></video><figcaption>Mandela&#x27;s Number Six. They locked him up for 27 years. Then he put on their shirt.</figcaption></figure>
+</div>
+<section id="films">
+<h2>Six more films it made</h2>
+<p class="muted">Each one is a true story, about two and a half minutes long, with sound.</p>
+<div class="films">
+<article><video controls playsinline preload="none" poster="posters/boston-tea-party.jpg" src="videos/boston-tea-party.mp4" aria-label="The Night Boston Dumped 92,000 Pounds of Tea"></video><h3>The Night Boston Dumped 92,000 Pounds of Tea</h3><p class="muted">They broke open 342 chests of tea, and then somebody replaced a broken padlock.</p></article>
+<article><video controls playsinline preload="none" poster="posters/tutankhamun.jpg" src="videos/tutankhamun.mp4" aria-label="The Candle in Tutankhamun&#x27;s Tomb"></video><h3>The Candle in Tutankhamun&#x27;s Tomb</h3><p class="muted">He had one season left and no money. Then a boy tripped on a stone step.</p></article>
+<article><video controls playsinline preload="none" poster="posters/vasa.jpg" src="videos/vasa.mp4" aria-label="The Vasa: Sunk in 1,300 Metres"></video><h3>The Vasa: Sunk in 1,300 Metres</h3><p class="muted">Everyone knew the ship would tip over. Nobody dared to tell the king.</p></article>
+<article><video controls playsinline preload="none" poster="posters/titanic.jpg" src="videos/titanic.mp4" aria-label="The Secret Behind Finding the Titanic"></video><h3>The Secret Behind Finding the Titanic</h3><p class="muted">Everyone thought he was looking for the Titanic. He was on a mission for the Navy.</p></article>
+<article><video controls playsinline preload="none" poster="posters/goodyear.jpg" src="videos/goodyear.mp4" aria-label="The Man Who Dropped Rubber On A Stove"></video><h3>The Man Who Dropped Rubber On A Stove</h3><p class="muted">He was jailed for debt, he sold his children&#x27;s schoolbooks, and he never gave up on rubber.</p></article>
+<article><video controls playsinline preload="none" poster="posters/rosetta-stone.jpg" src="videos/rosetta-stone.mp4" aria-label="The Stone That Made Egypt Speak"></video><h3>The Stone That Made Egypt Speak</h3><p class="muted">Nobody had read this writing for 1,400 years. He&#x27;d promised that he would when he was a boy.</p></article>
+</div>
+</section>
+<section>
+<h2>One shot, as written and as drawn</h2>
+<p class="muted">You choose the place, the time of day, the camera, the people and what they are doing. The studio draws it straight away, so you can fix a shot before any voice is recorded.</p>
+<div class="pair">
+<figure><img src="img/shot-form.jpg" width="822" height="558" alt="The shot editor: a line of narration, with menus for place, time, camera, people, objects and effects" loading="lazy"><figcaption>A shot from Tutankhamun's tomb in the editor</figcaption></figure>
+<figure><img src="img/shot-drawn.jpg" width="360" height="640" alt="The same shot drawn: Howard Carter digging in the desert" loading="lazy"><figcaption>The live preview beside it</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>How it is built</h2>
+<dl>
+<dt>Drawing engine</dt><dd>TypeScript and three.js. It has 44 places, 78 objects and 42 actions, and it stages the people, camera and light for every shot.</dd>
+<dt>Server</dt><dd>Python. It checks the script, records the narrator, mixes the sound and renders the finished film.</dd>
+<dt>Studio</dt><dd>React. This is where a script is written, edited shot by shot, previewed and scheduled.</dd>
+</dl>
+</section>
+<section>
+<h2>See more</h2>
+<p>New films go up every day on <a href="https://www.youtube.com/@TinyHistoryTown">Tiny History Town</a>.</p>
+<details><summary>Picture credits</summary><ul>
+<li>Mandela&#x27;s Number Six: Young Mandela; President Bill Clinton with Nelson Mandela by Robert McNeely, White House. Public domain.</li>
+<li>The Night Boston Dumped 92,000 Pounds of Tea: Samuel Adams by John Singleton Copley; Boston Tea Party by Nathaniel Currier. Public domain.</li>
+<li>The Candle in Tutankhamun&#x27;s Tomb: Photographs from the tomb excavation by Harry Burton. Public domain.</li>
+<li>The Vasa: Sunk in 1,300 Metres: Vasa, 14 May 1961, press photo. Public domain.</li>
+<li>The Secret Behind Finding the Titanic: Titanic wreck bow, courtesy of NOAA / Institute for Exploration. Public domain.</li>
+<li>The Man Who Dropped Rubber On A Stove: Charles Goodyear by Southworth &amp; Hawes. Public domain.</li>
+<li>The Stone That Made Egypt Speak: Jean-François Champollion by Léon Cogniet; Rosetta Stone, International Congress of Orientalists, 1874. Public domain.</li>
+</ul><p>All from Wikimedia Commons, cropped.</p></details>
+</section>
+</main>
+<footer class="muted">The studio runs privately. This page shows what it makes.</footer>
+</div>
+<script>
+// only one film plays at a time
+document.addEventListener('play', (e) => {
+  for (const v of document.querySelectorAll('video')) if (v !== e.target) v.pause();
+}, true);
+</script>
+</body>
+</html>
